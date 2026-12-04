@@ -229,7 +229,7 @@
             v-for="project in cv.projects.filter(p => p.featured).slice(0, 6)" 
             :key="project.id" 
             :card="project" 
-            class="md:col-span-2 h-[300px]"
+            class="md:col-span-2 min-h-[300px]"
          />
       </div>
     </div>
@@ -311,10 +311,10 @@
                    </div>
                    <div>
                       <h3 class="font-bold text-white text-base md:text-lg">{{ edu.degree }}</h3>
-                      <p class="text-sm text-bento-subtext font-medium">{{ edu.institution }}</p>
+                      <p v-if="edu.institution" class="text-sm text-bento-subtext font-medium">{{ edu.institution }}</p>
                    </div>
                 </div>
-                <div class="text-[10px] md:text-xs text-bento-subtext font-mono bg-white/5 px-3 py-1.5 rounded-full border border-white/5 whitespace-nowrap self-start md:self-center">
+                <div v-if="edu.year" class="text-[10px] md:text-xs text-bento-subtext font-mono bg-white/5 px-3 py-1.5 rounded-full border border-white/5 whitespace-nowrap self-start md:self-center">
                    {{ edu.year }}
                 </div>
              </div>

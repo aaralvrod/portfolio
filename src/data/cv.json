@@ -89,6 +89,10 @@
       "degree": "CFGS - Desarrollo de Aplicaciones Web",
       "institution": "Instituto de Formación Profesional",
       "year": "2022 - 2026"
+    },
+    {
+      "id": 4,
+      "degree": "Especialización en Ciberseguridad en Entornos de las Tecnologías de la Información"
     }
   ],
   "languages": [
@@ -109,7 +113,7 @@
     {
       "id": 1,
       "title": "Intranet Ayto. Santa Úrsula",
-      "description": "Intranet para la gestión de activos, solicitudes y consulta de información administrativa para el ayuntamiento de Santa Úrsula",
+      "description": "Intranet desarrollada para el Ayuntamiento de Santa Úrsula con el objetivo de centralizar la gestión de activos, las solicitudes internas y la consulta de información administrativa. Reúne en un mismo espacio herramientas para facilitar el seguimiento de estos procesos y el acceso a la información por parte del personal municipal.",
       "tags": [
         "Python",
         "Django",
@@ -122,13 +126,12 @@
         "HTML",
         "Otros"
       ],
-      "codeUrl": "https://github.com/aaralvrod/IntranetSantaUrsula",
       "featured": true
     },
     {
       "id": 2,
       "title": "Transporte Digital",
-      "description": "Aplicación web para la digitalización del transporte público",
+      "description": "Aplicación web orientada a digitalizar procesos relacionados con el transporte público. El proyecto busca trasladar a un entorno online tareas que tradicionalmente pueden gestionarse de forma manual, ofreciendo una base para organizar mejor la información y simplificar el trabajo diario del sector.",
       "tags": [
         "Python",
         "Django",
@@ -141,13 +144,12 @@
         "HTML",
         "Otros"
       ],
-      "codeUrl": "",
       "featured": true
     },
     {
       "id": 3,
       "title": "Gameside",
-      "description": "Aplicación web para la venta online de videojuegos",
+      "description": "Aplicación web de comercio electrónico dedicada a la venta de videojuegos. Gameside reúne la oferta en un catálogo online y plantea un espacio desde el que las personas interesadas pueden consultar los juegos disponibles y realizar sus compras por internet.",
       "tags": [
         "Python",
         "Django",
@@ -157,61 +159,56 @@
         "HTML",
         "Otros"
       ],
-      "codeUrl": "https://github.com/aaralvrod/gameside",
       "featured": true
     },
     {
       "id": 4,
       "title": "Lumino",
-      "description": "Plataforma de Educación Online - Sistema completo de gestión de cursos y estudiantes",
+      "description": "Plataforma de educación online pensada para gestionar cursos y estudiantes desde un único sistema. Lumino ofrece una base para organizar la actividad formativa y reunir la información necesaria para administrar tanto la oferta de cursos como las personas que participan en ella.",
       "tags": [
         "Python",
         "Django",
         "Bootstrap"
       ],
-      "codeUrl": "https://github.com/edumel20/lumino",
       "featured": true
     },
     {
       "id": 5,
       "title": "Tribu",
-      "description": "Pequeña Red Social - Conecta personas y comunidades",
+      "description": "Pequeña red social creada para conectar personas y comunidades. Tribu propone un espacio digital en el que los usuarios pueden reunirse en torno a intereses compartidos y mantener el contacto dentro de distintas comunidades.",
       "tags": [
         "Python",
         "Django",
         "Bootstrap"
       ],
-      "codeUrl": "https://github.com/edumel20/tribu/tree/main",
       "featured": true
     },
     {
       "id": 6,
       "title": "Tienda de Cafés",
-      "description": "Aplicación web para la venta de cafés",
+      "description": "Aplicación web para la venta de cafés, desarrollada con Vue y TypeScript. La tienda presenta una experiencia online centrada en descubrir la oferta de café y facilita que los clientes consulten los productos desde una interfaz web.",
       "tags": [
         "TypeScript",
         "HTML",
         "Vue"
       ],
-      "codeUrl": "https://github.com/edumel20/tienda_VUE",
       "featured": true
     },
     {
       "id": 7,
       "title": "SuperTodo",
-      "description": "Aplicación de gestión de tareas con funcionalidades avanzadas",
+      "description": "Aplicación de gestión de tareas construida con Django. SuperTodo está pensada para ayudar a organizar pendientes y hacer seguimiento del trabajo, con funcionalidades adicionales que amplían las opciones de una lista de tareas básica.",
       "tags": [
         "Python",
         "Django",
         "Bootstrap"
       ],
-      "codeUrl": "https://github.com/aaralvrod/dsw/tree/main/ut2/supertodo",
       "featured": false
     },
     {
       "id": 8,
       "title": "AstroPi Mission Space Lab",
-      "description": "Experimento espacial para la ISS - Cálculo de velocidad orbital usando visión artificial en Raspberry Pi",
+      "description": "Experimento del programa AstroPi Mission Space Lab realizado para la Estación Espacial Internacional. Utiliza visión artificial con OpenCV en una Raspberry Pi para analizar imágenes y calcular la velocidad orbital, combinando programación y procesamiento de datos en el contexto de una misión espacial educativa.",
       "tags": [
         "Python",
         "OpenCV",
@@ -219,7 +216,6 @@
         "Raspberry Pi"
       ],
       "demoUrl": "https://astro-pi.org/mission-space-lab",
-      "codeUrl": "https://github.com/iespuertodelacruz/astropi-2425/tree/main/mission-space-lab",
       "featured": true
     }
   ]

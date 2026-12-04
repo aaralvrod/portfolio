@@ -9,7 +9,7 @@
       <!-- Abstract App Icon / Logo -->
       <div class="absolute inset-0 flex items-center justify-center">
          <div :class="['w-14 h-14 rounded-2xl shadow-2xl flex items-center justify-center border group-hover:scale-110 transition-transform duration-500 backdrop-blur-md', getIconClass(card.id)]">
-            <FolderGit2 v-if="!card.demoUrl" class="w-6 h-6" />
+            <FolderKanban v-if="!card.demoUrl" class="w-6 h-6" />
             <Globe v-else class="w-6 h-6" />
          </div>
       </div>
@@ -26,7 +26,7 @@
         <h3 class="font-extrabold text-lg text-white mb-2 group-hover:text-accent-blue transition-colors flex items-center gap-1.5">
           <span>{{ card.title }}</span>
         </h3>
-        <p class="text-bento-subtext text-xs md:text-sm leading-relaxed line-clamp-3">
+        <p class="text-bento-subtext text-xs md:text-sm leading-relaxed">
           {{ card.description }}
         </p>
       </div>
@@ -44,25 +44,15 @@
           </span>
         </div>
 
-        <!-- Buttons -->
-        <div class="flex items-center gap-2.5 mt-1">
+        <!-- Demo link -->
+        <div v-if="card.demoUrl" class="flex items-center gap-2.5 mt-1">
           <a 
-            v-if="card.demoUrl" 
             :href="card.demoUrl" 
             target="_blank"
             class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-white text-black text-xs font-bold rounded-xl hover:bg-gray-200 transition-colors shadow-lg"
           >
             <ExternalLink class="w-3.5 h-3.5" />
             Demo
-          </a>
-          <a 
-            v-if="card.codeUrl" 
-            :href="card.codeUrl" 
-            target="_blank"
-            class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-white/5 text-white text-xs font-semibold rounded-xl border border-white/5 hover:bg-white/10 transition-colors"
-          >
-            <Github class="w-3.5 h-3.5 text-gray-300" />
-            Código
           </a>
         </div>
       </div>
@@ -71,7 +61,7 @@
 </template>
 
 <script setup>
-import { FolderGit2, Globe, ExternalLink, Github } from 'lucide-vue-next';
+import { FolderKanban, Globe, ExternalLink } from 'lucide-vue-next';
 
 defineProps({
   card: {
