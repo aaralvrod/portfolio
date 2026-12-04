@@ -92,7 +92,9 @@
     },
     {
       "id": 4,
-      "degree": "Especialización en Ciberseguridad en Entornos de las Tecnologías de la Información"
+      "degree": "Especialización en Ciberseguridad en Entornos de las Tecnologías de la Información",
+      "institution": "IES Puerto de la Cruz - Telesforo Bravo",
+      "year": "2026 - 2027"
     }
   ],
   "languages": [
@@ -131,7 +133,7 @@
     {
       "id": 2,
       "title": "Transporte Digital",
-      "description": "Aplicación web orientada a digitalizar procesos relacionados con el transporte público. El proyecto busca trasladar a un entorno online tareas que tradicionalmente pueden gestionarse de forma manual, ofreciendo una base para organizar mejor la información y simplificar el trabajo diario del sector.",
+      "description": "Aplicación de transporte público inspirada en el modelo de Uber y adaptada al servicio de taxis. Permite solicitar y reservar taxis, consultar mapas interactivos para orientarse durante el servicio e incluye una pasarela de pago integrada para gestionar los pagos desde la propia aplicación.",
       "tags": [
         "Python",
         "Django",
